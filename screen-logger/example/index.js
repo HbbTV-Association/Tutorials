@@ -10,7 +10,7 @@ function init() {
 
     nav = new NavList(examples, "app");
 
-    rcUtils.setKeyset(rcUtils.MASK_CONSTANT_NAVIGATION);
+    rcUtils.setKeyset(appObject, rcUtils.MASK_CONSTANT_NAVIGATION);
     rcUtils.registerKeyEventListener();
   }
 }
